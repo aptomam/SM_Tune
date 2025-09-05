@@ -3,6 +3,8 @@
 
 //---------------------------------
 // PIN mapping
+// Uj verzio
+
 
 #define AnalogPIN_FWD  36    // FORward GPIO36 -> ADC1_0 
 #define AnalogPIN_REF  39    // REFlected GPIO39 -> ADC1_3
